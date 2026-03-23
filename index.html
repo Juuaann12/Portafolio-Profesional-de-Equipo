@@ -71,68 +71,105 @@
             <div class="grid">
 
                 <!-- Juan -->
-                <div class="card">
+                <div class="card card-jp">
+                    <!-- Foto del integrante — reemplaza foto-jp.jpg con tu imagen -->
+                    <div class="member-photo">
+                        <img src="images/juan.jpeg" alt="Juan Pablo Tarapuez">
+                        <div class="photo-placeholder">JP</div>
+                    </div>
+
                     <h3>Juan Pablo Tarapuez</h3>
-                    <p><strong>Backend & APIs</strong></p>
+                    <p><strong>Backend &amp; APIs</strong></p>
 
                     <h4>Habilidades</h4>
-                    <ul>
-                        <li>Node.js / Express / Django</li>
-                        <li>APIs REST</li>
-                        <li>JWT y seguridad</li>
-                        <li>Arquitectura backend</li>
-                        <li>Integración de servicios</li>
+                    <ul class="skills-list">
+                        <li data-icon="🟢">Node.js / Express / Django</li>
+                        <li data-icon="🔗">APIs REST</li>
+                        <li data-icon="🔐">JWT y seguridad</li>
+                        <li data-icon="🏗️">Arquitectura backend</li>
+                        <li data-icon="⚙️">Integración de servicios</li>
                     </ul>
+
+                    <div class="tech-icons">
+                        <span class="tech-badge" title="Node.js">Node</span>
+                        <span class="tech-badge" title="Express">Express</span>
+                        <span class="tech-badge" title="Django">Django</span>
+                        <span class="tech-badge" title="REST API">REST</span>
+                    </div>
 
                     <h4>Proyectos</h4>
                     <ul>
-                        <li>API REST con autenticación</li>
-                        <li>Sistema CRUD completo</li>
-                        <li>Servicio de login seguro</li>
+                        <li data-icon="🚀">API REST con autenticación</li>
+                        <li data-icon="🗃️">Sistema CRUD completo</li>
+                        <li data-icon="🛡️">Servicio de login seguro</li>
                     </ul>
                 </div>
 
                 <!-- Marlon -->
-                <div class="card">
+                <div class="card card-ml">
+                    <div class="member-photo">
+                        <img src="images/marlon.jpeg" alt="Marlon Montenegro">
+                        <div class="photo-placeholder">ML</div>
+                    </div>
+
                     <h3>Marlon Montenegro</h3>
-                    <p><strong>Frontend & UI/UX</strong></p>
+                    <p><strong>Frontend &amp; UI/UX</strong></p>
 
                     <h4>Habilidades</h4>
-                    <ul>
-                        <li>HTML, CSS, JavaScript</li>
-                        <li>React / Vue</li>
-                        <li>Diseño responsive</li>
-                        <li>Tailwind / Bootstrap</li>
-                        <li>UX optimizada</li>
+                    <ul class="skills-list">
+                        <li data-icon="🌐">HTML, CSS, JavaScript</li>
+                        <li data-icon="⚛️">React / Vue</li>
+                        <li data-icon="📱">Diseño responsive</li>
+                        <li data-icon="🎨">Tailwind / Bootstrap</li>
+                        <li data-icon="✨">UX optimizada</li>
                     </ul>
+
+                    <div class="tech-icons">
+                        <span class="tech-badge" title="HTML5">HTML5</span>
+                        <span class="tech-badge" title="CSS3">CSS3</span>
+                        <span class="tech-badge" title="JavaScript">JS</span>
+                        <span class="tech-badge" title="React">React</span>
+                    </div>
 
                     <h4>Proyectos</h4>
                     <ul>
-                        <li>Plataforma web interactiva</li>
-                        <li>Landing page profesional</li>
-                        <li>Dashboard administrativo</li>
+                        <li data-icon="💻">Plataforma web interactiva</li>
+                        <li data-icon="🖥️">Landing page profesional</li>
+                        <li data-icon="📊">Dashboard administrativo</li>
                     </ul>
                 </div>
 
                 <!-- Kevin -->
-                <div class="card">
+                <div class="card card-kb">
+                    <div class="member-photo">
+                        <img src="images/kevin.jpeg" alt="Kevin Bastidas">
+                        <div class="photo-placeholder">KB</div>
+                    </div>
+
                     <h3>Kevin Bastidas</h3>
-                    <p><strong>Bases de Datos & DevOps</strong></p>
+                    <p><strong>Bases de Datos &amp; DevOps</strong></p>
 
                     <h4>Habilidades</h4>
-                    <ul>
-                        <li>MySQL / PostgreSQL / MongoDB</li>
-                        <li>Modelado de datos</li>
-                        <li>Optimización de consultas</li>
-                        <li>Despliegue (AWS, Vercel)</li>
-                        <li>Docker básico</li>
+                    <ul class="skills-list">
+                        <li data-icon="🐘">MySQL / PostgreSQL / MongoDB</li>
+                        <li data-icon="📐">Modelado de datos</li>
+                        <li data-icon="⚡">Optimización de consultas</li>
+                        <li data-icon="☁️">Despliegue (AWS, Vercel)</li>
+                        <li data-icon="🐳">Docker básico</li>
                     </ul>
+
+                    <div class="tech-icons">
+                        <span class="tech-badge" title="Python">Python</span>
+                        <span class="tech-badge" title="SQL">SQL</span>
+                        <span class="tech-badge" title="MongoDB">MongoDB</span>
+                        <span class="tech-badge" title="Docker">Docker</span>
+                    </div>
 
                     <h4>Proyectos</h4>
                     <ul>
-                        <li>Base de datos escalable</li>
-                        <li>App desplegada en la nube</li>
-                        <li>Automatización CI/CD</li>
+                        <li data-icon="🗄️">Base de datos escalable</li>
+                        <li data-icon="🌍">App desplegada en la nube</li>
+                        <li data-icon="🔄">Automatización CI/CD</li>
                     </ul>
                 </div>
 
@@ -143,9 +180,54 @@
         <section id="contacto">
             <h2>Contacto</h2>
 
-            <p>Juan Pablo Tarapuez: 3193504289</p>
-            <p>Kevin Bastidas: 3208593852</p>
-            <p>Marlon Montenegro: 3169845525</p>
+            <div class="contacto-grid">
+
+                <div class="contact-card">
+                    <div class="contact-avatar contact-avatar-jp">JP</div>
+                    <h3 class="contact-name">Juan Pablo Tarapuez</h3>
+                    <p class="contact-role">Backend &amp; APIs</p>
+                    <a class="contact-item contact-phone" href="tel:3193504289">
+                        <span class="contact-icon">📞</span>
+                        <span>3193504289</span>
+                    </a>
+                    <a class="contact-item contact-email"
+                        href="mailto:juanpablo@email.com">
+                        <span class="contact-icon">✉️</span>
+                        <span>juanpablo@email.com</span>
+                    </a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-avatar contact-avatar-kb">KB</div>
+                    <h3 class="contact-name">Kevin Bastidas</h3>
+                    <p class="contact-role">Bases de Datos &amp; DevOps</p>
+                    <a class="contact-item contact-phone" href="tel:3208593852">
+                        <span class="contact-icon">📞</span>
+                        <span>3208593852</span>
+                    </a>
+                    <a class="contact-item contact-email"
+                        href="mailto:kevin@email.com">
+                        <span class="contact-icon">✉️</span>
+                        <span>kevin@email.com</span>
+                    </a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-avatar contact-avatar-ml">ML</div>
+                    <h3 class="contact-name">Marlon Montenegro</h3>
+                    <p class="contact-role">Frontend &amp; UI/UX</p>
+                    <a class="contact-item contact-phone" href="tel:3169845525">
+                        <span class="contact-icon">📞</span>
+                        <span>3169845525</span>
+                    </a>
+                    <a class="contact-item contact-email"
+                        href="mailto:marlon@email.com">
+                        <span class="contact-icon">✉️</span>
+                        <span>marlon@email.com</span>
+                    </a>
+                </div>
+
+            </div>
         </section>
 
         <!-- Footer -->
